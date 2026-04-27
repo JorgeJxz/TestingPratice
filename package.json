@@ -1,0 +1,24 @@
+{
+  "name": "ejercicio-test-open-wc",
+  "version": "1.0.0",
+  "description": "Ejercicio básico de testing con Open WC y Lit",
+  "main": "ejercicioTest1Form.js",
+  "scripts": {
+    "test": "web-test-runner \"ejercicioTest1.js\" --node-resolve --playwright --browsers chromium",
+    "test:watch": "web-test-runner \"ejercicioTest1.js\" --node-resolve --watch --playwright --browsers chromium"
+  },
+  "keywords": [
+    "testing",
+    "open-wc",
+    "lit",
+    "web-components"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@open-wc/testing": "^4.0.0",
+    "@web/test-runner": "^0.18.0",
+    "@web/test-runner-playwright": "^0.11.0",
+    "lit": "^3.1.0"
+  }
+}
